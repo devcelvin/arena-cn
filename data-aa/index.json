@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T22:46:18.724Z",
+ "generatedAt": "2026-11-28T21:47:49.471Z",
  "source": {
   "publisher": "Artificial Analysis",
   "url": "https://artificialanalysis.ai",
@@ -21,8 +21,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 158,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -39,8 +39,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 169,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Gemini 4 Neon (Xhigh)",
     "org": "Google",
@@ -57,8 +57,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 174,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -75,8 +75,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 169,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Gemini 4 Neon (Xhigh)",
     "org": "Google",
@@ -93,8 +93,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 122,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -111,8 +111,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 158,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -129,8 +129,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 169,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -147,12 +147,12 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 118,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "GPT Image 2.6 Sunburst (max)",
     "org": "OpenAI",
-    "score": 1264
+    "score": 1266
    },
    "unit": "ELO",
    "note": "免费层只给 ELO 与 ci_95，不提供对战次数与发布日期"
@@ -165,12 +165,12 @@
    "parent": "aa-arena-image",
    "isBoard": false,
    "modelCount": 87,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "MAI-Image-2.7",
     "org": "Microsoft AI",
-    "score": 1217
+    "score": 1218
    },
    "unit": "ELO",
    "note": null
@@ -183,8 +183,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 45,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "MAGI-2",
     "org": "Sand.ai",
@@ -201,8 +201,8 @@
    "parent": "aa-arena-video",
    "isBoard": false,
    "modelCount": 44,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "HeyGen Video 1",
     "org": "HeyGen",
@@ -219,12 +219,12 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 106,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
-    "name": "Eleven v4 Turbo",
-    "org": "ElevenLabs",
-    "score": 1343
+    "name": "Qwen-Audio-3.1-TTS-Plus",
+    "org": "Alibaba",
+    "score": 1351
    },
    "unit": "ELO",
    "note": null
@@ -237,8 +237,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 469,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "North Mini Code",
     "org": "Cohere",
@@ -255,8 +255,8 @@
    "parent": "aa-price",
    "isBoard": false,
    "modelCount": 469,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "North Mini Code",
     "org": "Cohere",
@@ -273,8 +273,8 @@
    "parent": "aa-price",
    "isBoard": false,
    "modelCount": 469,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "North Mini Code",
     "org": "Cohere",
@@ -291,8 +291,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 397,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Celeris-1",
     "org": "Celeris",
@@ -309,8 +309,8 @@
    "parent": "aa-speed",
    "isBoard": false,
    "modelCount": 397,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "LFM3-1.7B",
     "org": "Liquid AI",
@@ -327,8 +327,8 @@
    "parent": "aa-speed",
    "isBoard": false,
    "modelCount": 397,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "Gemini 2.5 Flash-Lite (Non-reasoning)",
     "org": "Google",
@@ -345,8 +345,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 768,
-   "updatedAt": "2026-11-27T22:46:18.724Z",
-   "dataDate": "2026-11-27",
+   "updatedAt": "2026-11-28T21:47:49.471Z",
+   "dataDate": "2026-11-28",
    "topModel": {
     "name": "ERNIE 5.5 Flash Preview",
     "org": "Baidu",
