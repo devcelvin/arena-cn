@@ -1348,3 +1348,53 @@
 {"d":"11-28","k":"GPT-4o (Nov '24)","r":48,"s":212.47,"v":null}
 {"d":"11-28","k":"Llama 4 Maverick","r":49,"s":210.24,"v":null}
 {"d":"11-28","k":"Ling 3.0 Flash","r":50,"s":208.17,"v":null}
+{"d":"11-29","k":"Celeris-1","r":1,"s":1553.6,"v":null}
+{"d":"11-29","k":"Mercury 2.5","r":2,"s":656.05,"v":null}
+{"d":"11-29","k":"K2 Horizon 375B A23B","r":3,"s":505.1,"v":null}
+{"d":"11-29","k":"Muse Ember (Max)","r":4,"s":501.88,"v":null}
+{"d":"11-29","k":"Mercury 2","r":5,"s":494.45,"v":null}
+{"d":"11-29","k":"Muse Ember (Xhigh)","r":6,"s":435.72,"v":null}
+{"d":"11-29","k":"LFM3-VL-2B","r":7,"s":432.21,"v":null}
+{"d":"11-29","k":"LFM3-1.7B","r":8,"s":426.84,"v":null}
+{"d":"11-29","k":"Gemini 3.5 Flash-Lite","r":9,"s":419.15,"v":null}
+{"d":"11-29","k":"Nemotron 3.5 Super VL","r":10,"s":417.94,"v":null}
+{"d":"11-29","k":"Beam 1.0","r":11,"s":411.85,"v":null}
+{"d":"11-29","k":"Nemotron 3.5 Lightning","r":12,"s":363.49,"v":null}
+{"d":"11-29","k":"GPT-4.1 nano","r":13,"s":361.27,"v":null}
+{"d":"11-29","k":"Gemini 2.5 Flash-Lite (Reasoning)","r":14,"s":358.15,"v":null}
+{"d":"11-29","k":"Sarvam 105B (High)","r":15,"s":324.8,"v":null}
+{"d":"11-29","k":"Gemini 3.1 Flash-Lite","r":16,"s":322.86,"v":null}
+{"d":"11-29","k":"Nova Micro","r":17,"s":309.35,"v":null}
+{"d":"11-29","k":"Muse Spark 1.3 (Xhigh)","r":18,"s":305.25,"v":null}
+{"d":"11-29","k":"NVIDIA Nemotron 3 Nano 30B A3B (Non-reasoning)","r":19,"s":305.1,"v":null}
+{"d":"11-29","k":"DeepSeek V4.1 Flash (Non-reasoning)","r":20,"s":303.52,"v":null}
+{"d":"11-29","k":"North Mini Code","r":21,"s":299.69,"v":null}
+{"d":"11-29","k":"o3-mini (High)","r":22,"s":294.66,"v":null}
+{"d":"11-29","k":"Nemotron 3 Ultra 550B A55B (Reasoning)","r":23,"s":288.49,"v":null}
+{"d":"11-29","k":"Muse Spark 1.1 (Xhigh)","r":24,"s":288.11,"v":null}
+{"d":"11-29","k":"NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)","r":25,"s":280.23,"v":null}
+{"d":"11-29","k":"GPT-5.4 mini (Xhigh)","r":26,"s":277.87,"v":null}
+{"d":"11-29","k":"Ministral 3 3B","r":27,"s":272.96,"v":null}
+{"d":"11-29","k":"Gemini 2.5 Flash-Lite (Non-reasoning)","r":28,"s":269.34,"v":null}
+{"d":"11-29","k":"gpt-oss-120b (Low)","r":29,"s":260.32,"v":null}
+{"d":"11-29","k":"gpt-oss-20b (Low)","r":30,"s":256.38,"v":null}
+{"d":"11-29","k":"Muse Spark 1.2 (Xhigh)","r":31,"s":251.9,"v":null}
+{"d":"11-29","k":"gpt-oss-120b (High)","r":32,"s":251.26,"v":null}
+{"d":"11-29","k":"ERNIE 5.5 Flash Preview","r":33,"s":248.86,"v":null}
+{"d":"11-29","k":"o3-mini","r":34,"s":246.27,"v":null}
+{"d":"11-29","k":"GPT-5 nano (Medium)","r":35,"s":243.47,"v":null}
+{"d":"11-29","k":"GPT-5 nano (Minimal)","r":36,"s":240.3,"v":null}
+{"d":"11-29","k":"Claude Haiku 5.5 (Max)","r":37,"s":237.33,"v":null}
+{"d":"11-29","k":"Muse Spark Open (Xhigh)","r":38,"s":235.64,"v":null}
+{"d":"11-29","k":"GPT-5 nano (High)","r":39,"s":233.89,"v":null}
+{"d":"11-29","k":"Command A+","r":40,"s":233.29,"v":null}
+{"d":"11-29","k":"DeepSeek V4.1 Flash (Max)","r":41,"s":233.09,"v":null}
+{"d":"11-29","k":"Kimi K2.5 (Non-reasoning)","r":42,"s":232.26,"v":null}
+{"d":"11-29","k":"Qwen3 Coder 30B A3B Instruct","r":43,"s":224.57,"v":null}
+{"d":"11-29","k":"Gemini 4 Hydrogen (Xhigh)","r":44,"s":224.41,"v":null}
+{"d":"11-29","k":"Gemini 4 Hydrogen (Low)","r":45,"s":221.92,"v":null}
+{"d":"11-29","k":"Gemini 4 Hydrogen (Medium)","r":46,"s":219.91,"v":null}
+{"d":"11-29","k":"Gemini 3 Flash Preview (Reasoning)","r":47,"s":219.24,"v":null}
+{"d":"11-29","k":"Llama 4 Maverick","r":48,"s":218.35,"v":null}
+{"d":"11-29","k":"GPT-4o (Nov '24)","r":49,"s":212.47,"v":null}
+{"d":"11-29","k":"GLM-5.2 (Non-reasoning)","r":50,"s":210.78,"v":null}
