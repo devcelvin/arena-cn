@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T21:49:56.004Z",
+ "generatedAt": "2026-12-01T04:46:49.615Z",
  "source": {
   "publisher": "Artificial Analysis",
   "url": "https://artificialanalysis.ai",
@@ -20,9 +20,9 @@
    "scale": "index",
    "parent": null,
    "isBoard": true,
-   "modelCount": 158,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 160,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -38,9 +38,9 @@
    "scale": "index",
    "parent": null,
    "isBoard": true,
-   "modelCount": 169,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 171,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Gemini 4 Neon (Xhigh)",
     "org": "Google",
@@ -56,9 +56,9 @@
    "scale": "index",
    "parent": null,
    "isBoard": true,
-   "modelCount": 174,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 176,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -74,9 +74,9 @@
    "scale": "index",
    "parent": null,
    "isBoard": true,
-   "modelCount": 169,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 171,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Gemini 4 Neon (Xhigh)",
     "org": "Google",
@@ -92,9 +92,9 @@
    "scale": "index",
    "parent": null,
    "isBoard": true,
-   "modelCount": 122,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 124,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -110,9 +110,9 @@
    "scale": "index",
    "parent": null,
    "isBoard": true,
-   "modelCount": 158,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 160,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -128,9 +128,9 @@
    "scale": "index",
    "parent": null,
    "isBoard": true,
-   "modelCount": 169,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 171,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "org": "Anthropic",
@@ -147,8 +147,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 118,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "GPT Image 2.6 Sunburst (max)",
     "org": "OpenAI",
@@ -165,8 +165,8 @@
    "parent": "aa-arena-image",
    "isBoard": false,
    "modelCount": 87,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "MAI-Image-2.7",
     "org": "Microsoft AI",
@@ -183,8 +183,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 45,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "MAGI-2",
     "org": "Sand.ai",
@@ -201,12 +201,12 @@
    "parent": "aa-arena-video",
    "isBoard": false,
    "modelCount": 44,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "HeyGen Video 1",
     "org": "HeyGen",
-    "score": 1147
+    "score": 1145
    },
    "unit": "ELO",
    "note": null
@@ -219,8 +219,8 @@
    "parent": null,
    "isBoard": true,
    "modelCount": 106,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Qwen-Audio-3.1-TTS-Plus",
     "org": "Alibaba",
@@ -236,9 +236,9 @@
    "scale": "price",
    "parent": null,
    "isBoard": true,
-   "modelCount": 469,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 464,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "North Mini Code",
     "org": "Cohere",
@@ -254,9 +254,9 @@
    "scale": "price",
    "parent": "aa-price",
    "isBoard": false,
-   "modelCount": 469,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 464,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "North Mini Code",
     "org": "Cohere",
@@ -272,9 +272,9 @@
    "scale": "price",
    "parent": "aa-price",
    "isBoard": false,
-   "modelCount": 469,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 464,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "North Mini Code",
     "org": "Cohere",
@@ -290,13 +290,13 @@
    "scale": "speed",
    "parent": null,
    "isBoard": true,
-   "modelCount": 393,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 390,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Celeris-1",
     "org": "Celeris",
-    "score": 1553.6
+    "score": 1549.87
    },
    "unit": "token/s",
    "note": "取 performance 的中位吞吐；performance_v3 是均值口径，不混用"
@@ -308,13 +308,13 @@
    "scale": "seconds",
    "parent": "aa-speed",
    "isBoard": false,
-   "modelCount": 393,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 390,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "LFM3-1.7B",
     "org": "Liquid AI",
-    "score": 0.22
+    "score": 0.23
    },
    "unit": "秒",
    "note": null
@@ -326,13 +326,13 @@
    "scale": "seconds",
    "parent": "aa-speed",
    "isBoard": false,
-   "modelCount": 393,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 390,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
     "name": "Gemini 2.5 Flash-Lite (Non-reasoning)",
     "org": "Google",
-    "score": 0.3
+    "score": 0.31
    },
    "unit": "秒",
    "note": null
@@ -344,13 +344,13 @@
    "scale": "date",
    "parent": null,
    "isBoard": true,
-   "modelCount": 768,
-   "updatedAt": "2026-11-29T21:49:56.004Z",
-   "dataDate": "2026-11-29",
+   "modelCount": 771,
+   "updatedAt": "2026-12-01T04:46:49.615Z",
+   "dataDate": "2026-12-01",
    "topModel": {
-    "name": "ERNIE 5.5 Flash Preview",
-    "org": "Baidu",
-    "score": 20261123
+    "name": "Step 5",
+    "org": "StepFun",
+    "score": 20261130
    },
    "unit": null,
    "note": "按发布日期倒序；免费层列表分 4 页，已翻页合并"
