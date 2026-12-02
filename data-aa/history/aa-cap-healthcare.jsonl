@@ -1048,3 +1048,53 @@
 {"d":"12-01","k":"GPT-6 Sol (Max)","r":48,"s":45.1,"v":null}
 {"d":"12-01","k":"GPT-6 Astra (Low)","r":49,"s":45,"v":null}
 {"d":"12-01","k":"GPT-6.1 Terra (Max)","r":50,"s":44.7,"v":null}
+{"d":"12-02","k":"Claude Fable 5.2 (Max, Default Fallback)","r":1,"s":65,"v":null}
+{"d":"12-02","k":"Gemini 4 Neon (Xhigh)","r":2,"s":60,"v":null}
+{"d":"12-02","k":"Gemini 4 Neon (High)","r":3,"s":59,"v":null}
+{"d":"12-02","k":"Claude Opus 5.5 (Max, Default Fallback)","r":4,"s":58,"v":null}
+{"d":"12-02","k":"GPT-6.2 Astra (Max)","r":5,"s":57,"v":null}
+{"d":"12-02","k":"Gemini 4 Carbon (High)","r":6,"s":57,"v":null}
+{"d":"12-02","k":"Gemini 4 Neon (Medium)","r":7,"s":56,"v":null}
+{"d":"12-02","k":"Claude Opus 5.5 (Xhigh, Default Fallback)","r":8,"s":56,"v":null}
+{"d":"12-02","k":"Gemini 4 Carbon (Medium)","r":9,"s":55,"v":null}
+{"d":"12-02","k":"GPT-6.2 Astra (Xhigh)","r":10,"s":55,"v":null}
+{"d":"12-02","k":"GPT-6 Astra (Max)","r":11,"s":54,"v":null}
+{"d":"12-02","k":"Claude Sonnet 5.5 (Max, Default Fallback)","r":12,"s":54,"v":null}
+{"d":"12-02","k":"GPT-6.2 Astra (High)","r":13,"s":54,"v":null}
+{"d":"12-02","k":"GPT-6 Astra (Xhigh)","r":14,"s":53,"v":null}
+{"d":"12-02","k":"GPT-6.2 Sol (Max)","r":15,"s":53,"v":null}
+{"d":"12-02","k":"Gemini 4 Hydrogen (Xhigh)","r":16,"s":53,"v":null}
+{"d":"12-02","k":"GPT-6.2 Sol (Xhigh)","r":17,"s":52,"v":null}
+{"d":"12-02","k":"Kimi K3.1 Pro","r":18,"s":52,"v":null}
+{"d":"12-02","k":"GPT-6.1 Sol (Max)","r":19,"s":52,"v":null}
+{"d":"12-02","k":"Gemini 4 Carbon (Low)","r":20,"s":52,"v":null}
+{"d":"12-02","k":"Gemini 4 Hydrogen (High)","r":21,"s":52,"v":null}
+{"d":"12-02","k":"GPT-6 Astra (High)","r":22,"s":52,"v":null}
+{"d":"12-02","k":"Muse Wonder Full (Max)","r":23,"s":52,"v":null}
+{"d":"12-02","k":"Claude Opus 5.5 (High, Default Fallback)","r":24,"s":52,"v":null}
+{"d":"12-02","k":"GPT-6.1 Sol (Xhigh)","r":25,"s":51,"v":null}
+{"d":"12-02","k":"Gemini 4 Neon (Low)","r":26,"s":51,"v":null}
+{"d":"12-02","k":"Claude Fable 5.1 (Max, Default Fallback)","r":27,"s":51,"v":null}
+{"d":"12-02","k":"Claude Fable 5.1 (Xhigh, Default Fallback)","r":28,"s":51,"v":null}
+{"d":"12-02","k":"GPT-6.2 Sol (High)","r":29,"s":51,"v":null}
+{"d":"12-02","k":"Gemini 4 Argon (High)","r":30,"s":51,"v":null}
+{"d":"12-02","k":"Claude Opus 5.5 (Medium, Default Fallback)","r":31,"s":51,"v":null}
+{"d":"12-02","k":"GPT-6.2 Astra (Medium)","r":32,"s":50,"v":null}
+{"d":"12-02","k":"GPT-6 Astra (Medium)","r":33,"s":50,"v":null}
+{"d":"12-02","k":"GPT-6.1 Sol (High)","r":34,"s":49,"v":null}
+{"d":"12-02","k":"Muse Wonder (Max)","r":35,"s":49,"v":null}
+{"d":"12-02","k":"GPT-6.2 Sol (Medium)","r":36,"s":48,"v":null}
+{"d":"12-02","k":"Claude Fable 5.1 (High, Default Fallback)","r":37,"s":48,"v":null}
+{"d":"12-02","k":"Qwen4 Max","r":38,"s":48,"v":null}
+{"d":"12-02","k":"Step 5","r":39,"s":47,"v":null}
+{"d":"12-02","k":"Grok 4.7 (Xhigh)","r":40,"s":47,"v":null}
+{"d":"12-02","k":"Claude Sonnet 5.5 (Xhigh, Default Fallback)","r":41,"s":47,"v":null}
+{"d":"12-02","k":"Claude Opus 5 (Max)","r":42,"s":47,"v":null}
+{"d":"12-02","k":"Gemini 4 Hydrogen (Medium)","r":43,"s":47,"v":null}
+{"d":"12-02","k":"Grok 4.7 (High)","r":44,"s":46,"v":null}
+{"d":"12-02","k":"GPT-6.1 Sol (Medium)","r":45,"s":46,"v":null}
+{"d":"12-02","k":"Amazon Ergo","r":46,"s":46,"v":null}
+{"d":"12-02","k":"Claude Fable 5.1 (Medium, Default Fallback)","r":47,"s":45,"v":null}
+{"d":"12-02","k":"Claude Opus 5.5 (Low, Default Fallback)","r":48,"s":45,"v":null}
+{"d":"12-02","k":"GPT-6 Astra (Low)","r":49,"s":45,"v":null}
+{"d":"12-02","k":"GPT-6.1 Terra (Max)","r":50,"s":45,"v":null}
