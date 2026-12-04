@@ -1548,3 +1548,53 @@
 {"d":"12-03","k":"Krea 2 Medium Turbo","r":48,"s":1018,"v":null}
 {"d":"12-03","k":"GPT Image 1 (high)","r":49,"s":1018,"v":null}
 {"d":"12-03","k":"Seedream 5.0 Lite","r":50,"s":1017,"v":null}
+{"d":"12-04","k":"GPT Image 2.6 Sunburst (max)","r":1,"s":1266,"v":null}
+{"d":"12-04","k":"GPT Image 2.5 Sunburst (max)","r":2,"s":1228,"v":null}
+{"d":"12-04","k":"GPT Image 2.6 Flare (max)","r":3,"s":1227,"v":null}
+{"d":"12-04","k":"MAI-Image-2.7","r":4,"s":1215,"v":null}
+{"d":"12-04","k":"GPT Image 2.5 Flare (max)","r":5,"s":1212,"v":null}
+{"d":"12-04","k":"GPT Image 2 (high)","r":6,"s":1195,"v":null}
+{"d":"12-04","k":"FLUX 3.1 Image (Quality)","r":7,"s":1185,"v":null}
+{"d":"12-04","k":"FLUX 3.1 Image (Fast)","r":8,"s":1184,"v":null}
+{"d":"12-04","k":"Kling Image 4.0","r":9,"s":1179,"v":null}
+{"d":"12-04","k":"Nano Banana 2.1","r":10,"s":1172,"v":null}
+{"d":"12-04","k":"Grok Imagine Image 2.0","r":11,"s":1168,"v":null}
+{"d":"12-04","k":"MAI-Image-2.6","r":12,"s":1167,"v":null}
+{"d":"12-04","k":"MAI-Image-2.7-Flash","r":13,"s":1161,"v":null}
+{"d":"12-04","k":"Canva Craft","r":14,"s":1154,"v":null}
+{"d":"12-04","k":"Nano Banana 2 (Gemini 3.1 Flash Image)","r":15,"s":1145,"v":null}
+{"d":"12-04","k":"Seedream 5.5","r":16,"s":1133,"v":null}
+{"d":"12-04","k":"Muse Image","r":17,"s":1126,"v":null}
+{"d":"12-04","k":"GPT Image 1.5 (high)","r":18,"s":1124,"v":null}
+{"d":"12-04","k":"MAI-Image-2.6-Flash","r":19,"s":1123,"v":null}
+{"d":"12-04","k":"MAI-Image-2.5","r":20,"s":1117,"v":null}
+{"d":"12-04","k":"Nano Banana Pro (Gemini 3 Pro Image)","r":21,"s":1115,"v":null}
+{"d":"12-04","k":"MAI-Image-2.5-Pro","r":22,"s":1115,"v":null}
+{"d":"12-04","k":"FLUX 3 Image","r":23,"s":1114,"v":null}
+{"d":"12-04","k":"Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)","r":24,"s":1110,"v":null}
+{"d":"12-04","k":"Seedream 5.0 Pro","r":25,"s":1103,"v":null}
+{"d":"12-04","k":"Ming-Image-0.2-Design","r":26,"s":1093,"v":null}
+{"d":"12-04","k":"Qwen-Image-3.0-Pro","r":27,"s":1091,"v":null}
+{"d":"12-04","k":"Qwen-Image-3.0","r":28,"s":1076,"v":null}
+{"d":"12-04","k":"H3-Image Highspeed","r":29,"s":1070,"v":null}
+{"d":"12-04","k":"H3-Image","r":30,"s":1065,"v":null}
+{"d":"12-04","k":"Qwen-Image-2.1-Pro","r":31,"s":1058,"v":null}
+{"d":"12-04","k":"grok-imagine-image-quality","r":32,"s":1050,"v":null}
+{"d":"12-04","k":"Qwen-Image-2.1","r":33,"s":1047,"v":null}
+{"d":"12-04","k":"FLUX 3 Image Klein","r":34,"s":1039,"v":null}
+{"d":"12-04","k":"Fibo 2.0","r":35,"s":1037,"v":null}
+{"d":"12-04","k":"Krea 2 Large","r":36,"s":1035,"v":null}
+{"d":"12-04","k":"MAI-Image-2.5-Flash","r":37,"s":1035,"v":null}
+{"d":"12-04","k":"Qwen Image 2.0 Pro (2026-04-22)","r":38,"s":1032,"v":null}
+{"d":"12-04","k":"Seedream 4.5","r":39,"s":1031,"v":null}
+{"d":"12-04","k":"FLUX.2 [flex]","r":40,"s":1026,"v":null}
+{"d":"12-04","k":"Wan 2.6 Image","r":41,"s":1026,"v":null}
+{"d":"12-04","k":"Luma UNI 1 Max","r":42,"s":1025,"v":null}
+{"d":"12-04","k":"Recraft V4.1 Utility","r":43,"s":1025,"v":null}
+{"d":"12-04","k":"Ideogram 4.0 (Quality)","r":44,"s":1024,"v":null}
+{"d":"12-04","k":"Qwen-Image-2.1-Turbo","r":45,"s":1024,"v":null}
+{"d":"12-04","k":"grok-imagine-image","r":46,"s":1023,"v":null}
+{"d":"12-04","k":"FLUX.2 [max]","r":47,"s":1021,"v":null}
+{"d":"12-04","k":"HiDream-O1-Image-1.5","r":48,"s":1020,"v":null}
+{"d":"12-04","k":"Recraft V4.1 Utility Pro","r":49,"s":1020,"v":null}
+{"d":"12-04","k":"Krea 2 Medium Turbo","r":50,"s":1018,"v":null}
