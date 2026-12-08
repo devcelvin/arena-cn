@@ -1,6 +1,6 @@
 {
- "lastSuccess": "2026-12-06T21:57:24.249Z",
- "lastAttempt": "2026-12-06T21:57:24.249Z",
+ "lastSuccess": "2026-12-08T03:38:57.613Z",
+ "lastAttempt": "2026-12-08T03:38:57.613Z",
  "stale": false,
  "contractVersion": "aa-v2-free-2026-11",
  "lastError": null,
@@ -14,119 +14,119 @@
  "boards": {
   "aa-intelligence": {
    "ok": true,
-   "count": 167,
+   "count": 169,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-cap-finance": {
    "ok": true,
-   "count": 178,
+   "count": 180,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-cap-strategy": {
    "ok": true,
-   "count": 183,
+   "count": 185,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-cap-legal": {
    "ok": true,
-   "count": 178,
+   "count": 180,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-cap-healthcare": {
    "ok": true,
-   "count": 129,
+   "count": 130,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-cap-engineering": {
    "ok": true,
-   "count": 167,
+   "count": 169,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-cap-economics": {
    "ok": true,
-   "count": 178,
+   "count": 180,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-arena-image": {
    "ok": true,
    "count": 120,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-arena-image-edit": {
    "ok": true,
    "count": 89,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-arena-video": {
    "ok": true,
    "count": 46,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-arena-t2v": {
    "ok": true,
    "count": 44,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-arena-speech": {
    "ok": true,
-   "count": 108,
+   "count": 109,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-price": {
    "ok": true,
-   "count": 468,
+   "count": 471,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-price-input": {
    "ok": true,
-   "count": 468,
+   "count": 471,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-price-output": {
    "ok": true,
-   "count": 468,
+   "count": 471,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-speed": {
    "ok": true,
-   "count": 395,
+   "count": 397,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-ttft": {
    "ok": true,
-   "count": 395,
+   "count": 397,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-ttfa": {
    "ok": true,
-   "count": 395,
+   "count": 397,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   },
   "aa-new": {
    "ok": true,
-   "count": 778,
+   "count": 780,
    "warnings": [],
-   "lastSuccessAt": "2026-12-06T21:57:24.249Z"
+   "lastSuccessAt": "2026-12-08T03:38:57.613Z"
   }
  },
  "snapshotRetentionDays": 45,
- "repoSizeMB": 37.2
+ "repoSizeMB": 38.3
 }
