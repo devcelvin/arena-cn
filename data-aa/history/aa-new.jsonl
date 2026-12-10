@@ -1798,3 +1798,53 @@
 {"d":"12-09","k":"Inkling 2 Small","r":48,"s":20261105,"v":null}
 {"d":"12-09","k":"Tencent Hy4","r":49,"s":20261103,"v":null}
 {"d":"12-09","k":"Mistral Large 4 (Medium)","r":50,"s":20261029,"v":null}
+{"d":"12-10","k":"Nanbeige4.3-3B","r":1,"s":20261210,"v":null}
+{"d":"12-10","k":"Muse Ember 1.1 (Max)","r":2,"s":20261208,"v":null}
+{"d":"12-10","k":"Solar Mini 4.5","r":3,"s":20261208,"v":null}
+{"d":"12-10","k":"Ling 3.2 Flash","r":4,"s":20261205,"v":null}
+{"d":"12-10","k":"Qwen4 35B A3B (Xhigh)","r":5,"s":20261204,"v":null}
+{"d":"12-10","k":"MiniMax-M4 (Max)","r":6,"s":20261203,"v":null}
+{"d":"12-10","k":"MiniMax-M4 (Medium)","r":7,"s":20261203,"v":null}
+{"d":"12-10","k":"MiniMax-M4 (Xhigh)","r":8,"s":20261203,"v":null}
+{"d":"12-10","k":"MiniCPM5-15B-A2.5B","r":9,"s":20261203,"v":null}
+{"d":"12-10","k":"MiniMax-M4 (High)","r":10,"s":20261203,"v":null}
+{"d":"12-10","k":"MiniMax-M4 (Low)","r":11,"s":20261203,"v":null}
+{"d":"12-10","k":"GLM-5.4 (Low)","r":12,"s":20261202,"v":null}
+{"d":"12-10","k":"GLM-5.4 (High)","r":13,"s":20261202,"v":null}
+{"d":"12-10","k":"GLM-5.4 (Max)","r":14,"s":20261202,"v":null}
+{"d":"12-10","k":"Amazon Ergo","r":15,"s":20261201,"v":null}
+{"d":"12-10","k":"Step 5","r":16,"s":20261130,"v":null}
+{"d":"12-10","k":"Mi:dm K 3.0 Pro","r":17,"s":20261129,"v":null}
+{"d":"12-10","k":"ERNIE 5.5 Flash Preview","r":18,"s":20261123,"v":null}
+{"d":"12-10","k":"Ling-3.2-air","r":19,"s":20261123,"v":null}
+{"d":"12-10","k":"LingSante-3.1-flash","r":20,"s":20261122,"v":null}
+{"d":"12-10","k":"Inkling 2 Mini","r":21,"s":20261120,"v":null}
+{"d":"12-10","k":"Gemini 4 Neon (Low)","r":22,"s":20261118,"v":null}
+{"d":"12-10","k":"Gemini 4 Neon (Medium)","r":23,"s":20261118,"v":null}
+{"d":"12-10","k":"Gemini 4 Neon (Xhigh)","r":24,"s":20261118,"v":null}
+{"d":"12-10","k":"Gemini 4 Neon (High)","r":25,"s":20261118,"v":null}
+{"d":"12-10","k":"GPT-6.2 Sol (Xhigh)","r":26,"s":20261117,"v":null}
+{"d":"12-10","k":"Astra for Law 6.2 (Max)","r":27,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Astra (Xhigh)","r":28,"s":20261117,"v":null}
+{"d":"12-10","k":"JoyAI-VL-Preview","r":29,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Astra (Max)","r":30,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Sol (Medium)","r":31,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Astra (Medium)","r":32,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Sol (Max)","r":33,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Sol (Low)","r":34,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Astra (Low)","r":35,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Sol (High)","r":36,"s":20261117,"v":null}
+{"d":"12-10","k":"GPT-6.2 Astra (High)","r":37,"s":20261117,"v":null}
+{"d":"12-10","k":"Tencent Hy4 Flash","r":38,"s":20261116,"v":null}
+{"d":"12-10","k":"Qwen4 Max","r":39,"s":20261116,"v":null}
+{"d":"12-10","k":"Gemini 4 Hydrogen (Low)","r":40,"s":20261112,"v":null}
+{"d":"12-10","k":"Gemini 4 Hydrogen (Xhigh)","r":41,"s":20261112,"v":null}
+{"d":"12-10","k":"Gemini 4 Hydrogen (High)","r":42,"s":20261112,"v":null}
+{"d":"12-10","k":"Gemini 4 Hydrogen (Medium)","r":43,"s":20261112,"v":null}
+{"d":"12-10","k":"JT-4.1 Flash 236B A21B","r":44,"s":20261111,"v":null}
+{"d":"12-10","k":"Claude Fable 5.2 (Medium, Default Fallback)","r":45,"s":20261109,"v":null}
+{"d":"12-10","k":"Claude Fable 5.2 (Max, Default Fallback)","r":46,"s":20261109,"v":null}
+{"d":"12-10","k":"Claude Fable 5.2 (Xhigh, Default Fallback)","r":47,"s":20261109,"v":null}
+{"d":"12-10","k":"Muse Ember (Xhigh)","r":48,"s":20261109,"v":null}
+{"d":"12-10","k":"Claude Fable 5.2 (Low, Default Fallback)","r":49,"s":20261109,"v":null}
+{"d":"12-10","k":"Muse Ember (Max)","r":50,"s":20261109,"v":null}
