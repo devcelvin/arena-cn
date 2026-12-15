@@ -15,8 +15,8 @@
  *    免费层限流 **100 请求 / 24h 滚动窗口**（旧文档写的 1000 是 legacy 口径），
  *    禁止把 key 写进客户端代码、禁止公开分享 key。
  *
- * ============================ 免费层字段边界（2026-11-09 实测） ============================
- * LLM 列表 `/language/models/free`：分页 page_size=200、total_pages=4，共 727 条。
+ * ============================ 免费层字段边界（2026-12-16 复测） ============================
+ * LLM 列表 `/language/models/free`：分页 page_size=200、total_pages=5，共 801 条。
  *  顶层：id / name / slug / release_date / model_creator / evaluations /
  *        artificial_analysis_intelligence_index_cost / pricing / performance / performance_v3
  *  evaluations 只有 9 个字段：智能指数 + Coding/Agentic（官方已停发，恒 null）+ 6 个能力指数。
@@ -24,9 +24,13 @@
  *       Terminal-Bench/Tau2/IFBench/AIME/MATH-500 等）属 Pro 层，免费 key 拿不到，
  *       因此那 17 个细分榜已于 2026-11-09 下线（历史快照仍留在 data-aa/ 归档）。
  *  pricing：只有 input/output/cache_hit/cache_write，**没有** blended_3_to_1（改为本地按 3:1 现算）。
- *  performance：median_output_tokens_per_second / median_time_to_first_token_seconds /
- *               median_time_to_first_answer_token_seconds / median_end_to_end_response_time_seconds。
- *    performance_v3 是 mean_* 口径，统计含义不同，**不混用**（混用会造出假排名）。
+ *  ⚠️ 2026-12-11 起 performance 的 median_* 字段免费层**全量 null**
+ *    （median_output_tokens_per_second / median_time_to_first_token_seconds /
+ *      median_time_to_first_answer_token_seconds / median_end_to_end_response_time_seconds）。
+ *    现行免费层唯一有值的是 **performance_v3 的 mean_***：mean_output_tokens_per_second /
+ *    mean_time_to_first_token_seconds / mean_time_to_first_answer_token_seconds
+ *    （2026-12-16 实测 415/801 条有效）；速度 3 榜改取 performance_v3 均值口径，
+ *    前端 note 明示「均值」，不再叫中位数。
  *  媒体 5 端点：无分页，字段只有 id/name/slug/model_creator/elo/ci_95。
  *    ci_95 是数值（±ELO），不再是旧端点的 "-10/10" 字符串；
  *    **没有** appearances（对战次数）与 release_date。
@@ -39,7 +43,7 @@
  */
 
 /** 上游契约版本：写进 raw / meta / status，字段换代时用来跳过「数量波动」误判 */
-export const CONTRACT_VERSION = 'aa-v2-free-2026-11';
+export const CONTRACT_VERSION = 'aa-v2-free-2026-12';
 
 export const SOURCE = {
   publisher: 'Artificial Analysis',
@@ -65,7 +69,7 @@ export const ENDPOINTS = {
  * src   ：取哪个端点（ENDPOINTS 的 key）
  * field ：取该记录里的哪个字段作为分数
  * kind  ：'eval'（evaluations[field]）| 'price'（pricing[field]）|
- *         'blended'（按 3:1 现算混合价）| 'speed'（performance[field]）|
+ *         'blended'（按 3:1 现算混合价）| 'speed'（performance_v3[field]）|
  *         'elo'（媒体端点 elo）| 'date'（release_date）
  * scale ：校验量纲，见 validate.mjs
  * parent：二级榜 id（三级榜只出 latest，不写快照/趋势）
@@ -163,18 +167,18 @@ export const BOARDS = [
   {
     id: 'aa-speed', name: '输出速度', group: '性价比',
     scale: 'speed', parent: null, snapshot: true,
-    src: 'llm', kind: 'speed', field: 'median_output_tokens_per_second', unit: 'token/s',
-    note: '取 performance 的中位吞吐；performance_v3 是均值口径，不混用',
+    src: 'llm', kind: 'speed', field: 'mean_output_tokens_per_second', unit: 'token/s',
+    note: '取 performance_v3 均值吞吐（2026-12 起免费层 performance 中位字段全量 null）',
   },
   {
     id: 'aa-ttft', name: '首字延迟', group: '性价比',
     scale: 'seconds', parent: 'aa-speed',
-    src: 'llm', kind: 'speed', field: 'median_time_to_first_token_seconds', unit: '秒',
+    src: 'llm', kind: 'speed', field: 'mean_time_to_first_token_seconds', unit: '秒',
   },
   {
     id: 'aa-ttfa', name: '首答延迟', group: '性价比',
     scale: 'seconds', parent: 'aa-speed',
-    src: 'llm', kind: 'speed', field: 'median_time_to_first_answer_token_seconds', unit: '秒',
+    src: 'llm', kind: 'speed', field: 'mean_time_to_first_answer_token_seconds', unit: '秒',
   },
 
   // ======================= 一级：新模型（1 二级） =======================

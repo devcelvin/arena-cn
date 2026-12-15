@@ -1848,3 +1848,53 @@
 {"d":"12-10","k":"Muse Ember (Xhigh)","r":48,"s":20261109,"v":null}
 {"d":"12-10","k":"Claude Fable 5.2 (Low, Default Fallback)","r":49,"s":20261109,"v":null}
 {"d":"12-10","k":"Muse Ember (Max)","r":50,"s":20261109,"v":null}
+{"d":"12-15","k":"DeepSeek V4.1 Flash 1214 (Max)","r":1,"s":20261214,"v":null}
+{"d":"12-15","k":"GPT-6.3 Astra (Low)","r":2,"s":20261211,"v":null}
+{"d":"12-15","k":"GPT-6.3 Astra (Max)","r":3,"s":20261211,"v":null}
+{"d":"12-15","k":"GPT-6.3 Astra (Xhigh)","r":4,"s":20261211,"v":null}
+{"d":"12-15","k":"Nex N3-Flash-Preview (max)","r":5,"s":20261211,"v":null}
+{"d":"12-15","k":"GPT-6.3 Astra (Persistent)","r":6,"s":20261211,"v":null}
+{"d":"12-15","k":"GPT-6.3 Astra (High)","r":7,"s":20261211,"v":null}
+{"d":"12-15","k":"GPT-6.3 Astra (Medium)","r":8,"s":20261211,"v":null}
+{"d":"12-15","k":"Beam 2.0 (Pre-RL Checkpoint)","r":9,"s":20261211,"v":null}
+{"d":"12-15","k":"Nanbeige4.3-3B","r":10,"s":20261210,"v":null}
+{"d":"12-15","k":"MAI Code 2.1 (Max)","r":11,"s":20261210,"v":null}
+{"d":"12-15","k":"Muse Ember 1.1 (Max)","r":12,"s":20261208,"v":null}
+{"d":"12-15","k":"Solar Mini 4.5","r":13,"s":20261208,"v":null}
+{"d":"12-15","k":"Ling 3.2 Flash","r":14,"s":20261205,"v":null}
+{"d":"12-15","k":"Qwen4 35B A3B (High)","r":15,"s":20261204,"v":null}
+{"d":"12-15","k":"Qwen4 35B A3B (Low)","r":16,"s":20261204,"v":null}
+{"d":"12-15","k":"Qwen4 35B A3B (Non-reasoning)","r":17,"s":20261204,"v":null}
+{"d":"12-15","k":"Qwen4 35B A3B (Xhigh)","r":18,"s":20261204,"v":null}
+{"d":"12-15","k":"MiniMax-M4 (Max)","r":19,"s":20261203,"v":null}
+{"d":"12-15","k":"MiniMax-M4 (Medium)","r":20,"s":20261203,"v":null}
+{"d":"12-15","k":"MiniMax-M4 (Xhigh)","r":21,"s":20261203,"v":null}
+{"d":"12-15","k":"MiniCPM5-15B-A2.5B","r":22,"s":20261203,"v":null}
+{"d":"12-15","k":"MiniMax-M4 (High)","r":23,"s":20261203,"v":null}
+{"d":"12-15","k":"MiniMax-M4 (Low)","r":24,"s":20261203,"v":null}
+{"d":"12-15","k":"GLM-5.4 (Low)","r":25,"s":20261202,"v":null}
+{"d":"12-15","k":"GLM-5.4 (High)","r":26,"s":20261202,"v":null}
+{"d":"12-15","k":"GLM-5.4 (Max)","r":27,"s":20261202,"v":null}
+{"d":"12-15","k":"Amazon Ergo","r":28,"s":20261201,"v":null}
+{"d":"12-15","k":"Step 5","r":29,"s":20261130,"v":null}
+{"d":"12-15","k":"Mi:dm K 3.0 Pro","r":30,"s":20261129,"v":null}
+{"d":"12-15","k":"ERNIE 5.5 Flash Preview","r":31,"s":20261123,"v":null}
+{"d":"12-15","k":"Ling-3.2-air","r":32,"s":20261123,"v":null}
+{"d":"12-15","k":"LingSante-3.1-flash","r":33,"s":20261122,"v":null}
+{"d":"12-15","k":"Inkling 2 Mini","r":34,"s":20261120,"v":null}
+{"d":"12-15","k":"Gemini 4 Neon (Low)","r":35,"s":20261118,"v":null}
+{"d":"12-15","k":"Gemini 4 Neon (Medium)","r":36,"s":20261118,"v":null}
+{"d":"12-15","k":"Gemini 4 Neon (Xhigh)","r":37,"s":20261118,"v":null}
+{"d":"12-15","k":"Gemini 4 Neon (High)","r":38,"s":20261118,"v":null}
+{"d":"12-15","k":"MAI Code 2","r":39,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Sol (Xhigh)","r":40,"s":20261117,"v":null}
+{"d":"12-15","k":"Astra for Law 6.2 (Max)","r":41,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Astra (Xhigh)","r":42,"s":20261117,"v":null}
+{"d":"12-15","k":"JoyAI-VL-Preview","r":43,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Astra (Max)","r":44,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Sol (Medium)","r":45,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Astra (Medium)","r":46,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Sol (Max)","r":47,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Sol (Low)","r":48,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Astra (Low)","r":49,"s":20261117,"v":null}
+{"d":"12-15","k":"GPT-6.2 Sol (High)","r":50,"s":20261117,"v":null}

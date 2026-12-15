@@ -133,7 +133,7 @@ function assertContract(src, rows) {
   const sample = rows.find((r) => r && typeof r === 'object');
   if (!sample) throw new Error(`${src}：响应里没有可用的对象记录`);
   const required = src === 'llm'
-    ? ['evaluations', 'pricing', 'performance', 'release_date']
+    ? ['evaluations', 'pricing', 'performance_v3', 'release_date']
     : ['elo', 'ci_95'];
   const missing = required.filter((k) => !(k in sample));
   if (missing.length) {
@@ -158,7 +158,7 @@ function auditFields(rows) {
     else if (b.kind === 'price') n = rows.filter((r) => r.pricing?.[b.field] != null).length;
     else if (b.kind === 'blended') n = rows.filter((r) =>
       r.pricing?.price_1m_input_tokens != null && r.pricing?.price_1m_output_tokens != null).length;
-    else if (b.kind === 'speed') n = rows.filter((r) => r.performance?.[b.field] != null).length;
+    else if (b.kind === 'speed') n = rows.filter((r) => r.performance_v3?.[b.field] != null).length;
     else if (b.kind === 'date') n = rows.filter((r) => /^\d{4}-\d{2}-\d{2}$/.test(r.release_date || '')).length;
     coverage[`${b.id}:${b.kind}.${b.field}`] = n;
     if (n === 0) gaps.push(`${b.id} → ${b.kind}.${b.field} 全库 0 条有效值`);
@@ -235,8 +235,8 @@ function pickScore(row, board) {
     return (3 * i + o) / 4;
   }
   if (kind === 'speed') {
-    // 只取 performance 的 median_*；performance_v3 是 mean_*，统计口径不同不混用
-    const v = row.performance?.[field];
+    // 2026-12-11 起 performance 的 median_* 免费层全量 null，改取 performance_v3 的 mean_* 均值口径
+    const v = row.performance_v3?.[field];
     return v == null ? null : Number(v);
   }
   if (kind === 'elo') {
